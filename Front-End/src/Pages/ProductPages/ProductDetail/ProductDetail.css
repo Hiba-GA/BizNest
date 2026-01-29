@@ -1,0 +1,168 @@
+.product-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.product-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.main-image:hover {
+    transform: scale(1.02);
+}
+
+.product-name {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.price-tag {
+    margin-bottom: 25px;
+}
+
+.current-price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    margin-left: 15px;
+    font-size: 1.2rem;
+}
+
+.description {
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.spec-grid {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.status-in { color: #27ae60; font-weight: bold; }
+.status-out { color: #e74c3c; font-weight: bold; }
+
+
+.action-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.buy-btn {
+    background: #3498db;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.buy-btn:hover:not(:disabled) {
+    background: #2980b9;
+}
+
+.buy-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+
+.admin-zone {
+    display: flex;
+    gap: 10px; 
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    width: 100%; 
+}
+
+.edit-btn, .delete-btn {
+    flex: 1; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: 0.3s;
+    text-align: center;
+}
+
+
+.edit-btn {
+    background: #f1f1f1;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.edit-btn:hover {
+    background: #e5e5e5;
+}
+
+
+.delete-btn {
+    background: #fff;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #e74c3c;
+    color: #fff;
+}
+
+.edit-btn, .delete-btn {
+    padding: 8px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #f1f1f1;
+    color: #333;
+    
+}
+
+.delete-btn {
+    background: #fff;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #e74c3c;
+    color: #fff;
+}

@@ -1,0 +1,60 @@
+.static-page-container {
+  padding: 60px 20px;
+  background-color: #F9FAFB;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.static-card {
+  max-width: 800px;
+  width: 100%;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #E5E7EB;
+}
+
+.static-title {
+  color: #2563EB;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.static-subtitle, .last-updated {
+  text-align: center;
+  color: #6B7280;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+.static-section {
+  margin-bottom: 30px;
+}
+
+.static-section h2 {
+  color: #1E40AF;
+  font-size: 22px;
+  border-left: 4px solid #F59E0B;
+  padding-left: 15px;
+  margin-bottom: 15px;
+}
+
+.static-section p {
+  color: #111827;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.static-section ul {
+  padding-left: 20px;
+}
+
+.static-section li {
+  color: #111827;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}

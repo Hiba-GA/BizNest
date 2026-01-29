@@ -1,0 +1,114 @@
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.input-group input, .description-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.description-input {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding-top: 25px;
+}
+
+.image-upload-section {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.productCreateError {
+    color: #e74c3c;
+    background: #fdeded;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+/* Container for the checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    background: #f8f9fa;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    cursor: pointer;
+    transition: 0.3s;
+    width: fit-content;
+}
+
+.checkbox-group:hover {
+    background: #f0f2f5;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #444;
+    user-select: none;
+}
+
+/* Hide original checkbox */
+.checkbox-label input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 44px;
+    height: 22px;
+    background: #ccc;
+    border-radius: 20px;
+    position: relative;
+    outline: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/* The circle inside the switch */
+.checkbox-label input[type="checkbox"]::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    background: white;
+    transition: 0.3s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Checked state colors */
+.checkbox-label input[type="checkbox"]:checked {
+    background: #27ae60; /* Green for Active */
+}
+
+/* Move circle when checked */
+.checkbox-label input[type="checkbox"]:checked::before {
+    left: 24px;
+}
+
+/* Text color change when active */
+.checkbox-label span {
+    font-size: 0.95rem;
+}
